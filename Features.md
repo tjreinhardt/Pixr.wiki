@@ -14,12 +14,12 @@ _**Welcome to the Sweetr features list, here you'll find the different functiona
 
 # 2. Images
   * **Users that are logged in** can _upload_ images, and can _update_ and _delete_ their uploaded images
-  * **All users** can view images posted by other users **_and_** view images posted by a specific user
+  * **All users** can view images posted on the app **_and_** view images posted by a specific user
 
 ***
 
 # 3. Collections
   * **Users that are logged in** can _create_, _edit_ or _delete_ collections of their desired images.
-  * **__All users__** can view collections created by other users **_and_** view all collections posted by a _specific user_
+  * **__All users__** can view collections created by other users **_and_** view all collections from a _specific user_
   
 
