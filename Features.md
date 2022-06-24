@@ -14,7 +14,7 @@ _**Welcome to the Sweetr features list, here you'll find the different functiona
 
 # 2. Images
   * **Users that are logged in** can _upload_ images, and can _update_ and _delete_ their uploaded images
-  * **All users** can view images posted by other users **_and_** view all images posted by a specific user
+  * **All users** can view images posted by other users **_and_** view images posted by a specific user
 
 ***
 
