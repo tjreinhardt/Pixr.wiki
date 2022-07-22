@@ -4,7 +4,9 @@ store = {
     user: {
       id,
       username,
-      email
+      email,
+      lat,
+      long
     }
   },
   images: {
