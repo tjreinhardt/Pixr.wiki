@@ -19,7 +19,7 @@ _**Welcome to the Sweetr features list, here you'll find the different functiona
 ***
 
 # 3. Collections
-  * **Users that are logged in** can _view_, _create_, or _delete_ collections.
-  * **__Users__** can view the collections **_that they have created_**.
+  * **Users that are logged in** can _view_ images added to their collection, and add/remove images from their collection.
+  * **__Users__** can view the collection of images **_that they have created_**.
   
 
