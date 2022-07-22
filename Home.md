@@ -4,7 +4,7 @@
 
 ## Welcome! 
 
-**Sweetr**, a **Flickr** **_clone_**, is a place where users can upload and share images of their favorite desserts, sweets, treats and more!
+**Pixr**, a **Flickr** **_clone_**, is a place where users can upload and share images of their favorite parts of the world, and the beautiful things in it!
 
 
 ***
