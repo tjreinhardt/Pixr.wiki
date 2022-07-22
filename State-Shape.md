@@ -28,6 +28,9 @@ store = {
     title,
     createdAt,
     updatedAt
-  }
+  },
+  map: {
+    viewport,
+  },
 }
 ```
