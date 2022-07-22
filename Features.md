@@ -23,7 +23,7 @@ _**Welcome to the Sweetr features list, here you'll find the different functiona
   * **__Users__** can view the collection of images **_that they have created_**.
 
 # 4. Map
-  * **Users that are logged in** can use their current location when uploading to assign a geolocation/pin with image details to an image.
+  * **Users that are logged in** can use their current location when uploading an image to assign a geolocation/pin with image details to an image.
   * **Users** may interact with the map and view images/pins on the map.
   
 
