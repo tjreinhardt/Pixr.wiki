@@ -1,7 +1,7 @@
 
 ***
 
-_**Welcome to the Sweetr features list, here you'll find the different functionalities of the app that you'll be able to explore!**_
+_**Welcome to the Pixr features list, here you'll find the different functionalities of the app that you'll be able to explore!**_
 
 ***
 
