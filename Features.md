@@ -18,8 +18,12 @@ _**Welcome to the Sweetr features list, here you'll find the different functiona
 
 ***
 
-# 3. Collections
+# 3. Collection
   * **Users that are logged in** can _view_ images added to their collection, and add/remove images from their collection.
   * **__Users__** can view the collection of images **_that they have created_**.
+
+# 4. Map
+  * **Users that are logged in** can use their current location when uploading to assign a geolocation to an image.
+  * **Users** may interact with the map and view images/pins on the map.
   
 
