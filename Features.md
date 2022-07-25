@@ -19,7 +19,7 @@ _**Welcome to the Pixr features list, here you'll find the different functionali
 ***
 
 # 3. Collection
-  * **Users that are logged in** can _view_ images added to their collection, and add/remove images from their collection.
+  * **Users that are logged in** can create collections, _view_ images added to their collections, and move images one collection to the next.
   * **__Users__** can view the collection of images **_that they have created_**.
 
 # 4. Map
